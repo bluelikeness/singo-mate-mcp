@@ -18,9 +18,8 @@
 빌더 > 리소스 > MCP Server > MCP Server 생성 > Git 소스 빌드
 
 - Git 저장소 URL: 이 디렉터리를 담은 GitHub 저장소 URL (main 브랜치)
-- 런타임: Python
-- 빌드 명령어: `pip install -r requirements.txt`
-- 실행 명령어: `python3 server.py`
+- 빌더가 저장소 루트의 `Dockerfile` 기준으로 이미지를 만든다 (등록 폼에 언어·빌드·실행 명령 입력란은 없음)
+  - 베이스 이미지 python:3.12-slim, `pip install -r requirements.txt`로 의존성 설치, `python3 server.py` 실행
 - 컨테이너 포트: 8000 (PORT 환경 변수로 변경 가능)
 
 ## 로컬 테스트
